@@ -1,0 +1,21 @@
+query RoadsterQuery {
+  company {
+    ceo
+  }
+  roadster {
+    apoapsis_au
+  }
+}
+
+query UpcomingQuery($limit: Int) {
+  launchesUpcoming(limit: $limit) {
+    launch_date_utc
+    launch_site {
+      site_name
+    }
+    rocket {
+      rocket_type
+      rocket_name
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaNamespace" : "GeneratedApollo",
+  "input": {
+      "operationSearchPaths": [
+          "RawOperations/*.graphql",
+      ],
+      "schemaSearchPaths": [
+          "RawSchemas/*.graphql",
+      ]
+  },
+  "output" : {
+    "testMocks" : {
+      "none" : {
+      }
+    },
+    "schemaTypes" : {
+      "path" : "./GeneratedApollo",
+      "moduleType" : {
+        "embeddedInTarget" : {
+          "name" : "graphqltest"
+        }
+      }
+    },
+    "operations" : {
+      "inSchemaModule" : {
+      }
+    }
+  }
+}
